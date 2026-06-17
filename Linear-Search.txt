@@ -1,0 +1,29 @@
+Linear Search:-
+
+Question:arr=[2,5,7,3,1,9,0],target=1
+
+Code:-
+
+#include <iostream>
+#include<vector>
+using namespace std;
+int linearsearch(vector<int>arr,target){
+      int result;
+      int n=arr.size();
+      for(int i=0;i<n;i++){
+             if(arr[i]==target){
+                     result=i;
+                     break;
+             }
+             else{
+                     result=-1;
+             }
+      }
+      return result;
+}
+int main() {
+    vector<int>arr={2,5,7,3,1,9,0};
+    int target=1;
+    cout<<linearsearch(arr,target);
+    return 0;
+}
